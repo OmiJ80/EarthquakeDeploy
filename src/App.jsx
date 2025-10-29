@@ -1,3 +1,4 @@
+import React from 'react'
 import EarthquakeMap from './components/EarthquakeMap.jsx';
 import useEarthquakes from './hooks/useEarthquakes.js';
 
